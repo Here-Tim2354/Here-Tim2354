@@ -42,7 +42,6 @@
 | --- | --- | --- |
 | **[SCAU-Computer-Serving-Team/cst-pilot](https://github.com/SCAU-Computer-Serving-Team/cst-pilot)** | 便携式 Windows 现场诊断 Agent 套件（[官网](https://cst-pilot.cstoa.top/)）。Rust 2024 单体多端架构（GPUI 桌面 / 嵌入式 TUI / React 19 Web），安装包 170 MB -> 41 MB；内置纯 Rust `$MFT` 并行扫描、交互式 Runbook、`PathGuard`、BitLocker 脱敏 Hook 与双 Ed25519 + WAL 回滚更新器。 | ![Stars](https://img.shields.io/github/stars/SCAU-Computer-Serving-Team/cst-pilot?style=flat-square&label=Stars&labelColor=17181f&color=3b6bf5) |
 | **[SCAU-Computer-Serving-Team/cst-pilot-server](https://github.com/SCAU-Computer-Serving-Team/cst-pilot-server)** | CST Pilot 生产遥测与签名版本分发后端（Go + SQLite + Nginx），提供 Ed25519 防重放安装鉴权与多级限流。 | ![Stars](https://img.shields.io/github/stars/SCAU-Computer-Serving-Team/cst-pilot-server?style=flat-square&label=Stars&labelColor=17181f&color=3b6bf5) |
-| **[Here-Tim2354/pi](https://github.com/Here-Tim2354/pi)** | 个人定制维护的 Coding Agent 工具链分支，实现基于规则的 Prompt Cache 保活扩展、自定义边界 Hook 与 Windows 兼容修复。 | ![Stars](https://img.shields.io/github/stars/Here-Tim2354/pi?style=flat-square&label=Stars&labelColor=17181f&color=3b6bf5) |
 | **[Here-Tim2354/MinimumAgentLoop](https://github.com/Here-Tim2354/MinimumAgentLoop)** | 从零手写的极简 Python Agent Loop，包含 DeepSeek 思考链、Bash 工具调用、沙箱隔离与 CLI 权限模式。 | ![Stars](https://img.shields.io/github/stars/Here-Tim2354/MinimumAgentLoop?style=flat-square&label=Stars&labelColor=17181f&color=3b6bf5) |
 
 <details>
