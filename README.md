@@ -71,14 +71,14 @@
   ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
   ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 - 常用 AI 模型与 Agent 工具链：<br/>
-  ![Pi](https://img.shields.io/badge/Pi_(Custom_Fork)-111827?style=flat-square)
+  ![Pi](https://img.shields.io/badge/Pi_Fork-111827?style=flat-square)
   ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square)
   ![Codex](https://img.shields.io/badge/Codex-10A37F?style=flat-square)
   ![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
   ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
   ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 - 设计与知识工具：<br/>
-  ![Pencil](https://img.shields.io/badge/Pencil_(.pen)-18181B?style=flat-square)
+  ![Pencil](https://img.shields.io/badge/Pencil_.pen-18181B?style=flat-square)
   ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
   ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
 
