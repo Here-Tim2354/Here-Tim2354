@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.webp" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.webp" />
-  <img alt="Tim2354 · Blue-Hour Fluted Prism & Liquid Glass" src="./assets/banner-light.webp" width="100%" />
+  <img alt="Tim2354 · Blue-Hour Twilight Silk & Liquid Glass" src="./assets/banner-light.webp" width="100%" />
 </picture>
 
 <br/>
