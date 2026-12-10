@@ -7,7 +7,7 @@
     "strongColor": "#1a4be0",
     "weakColor": "#5c5c66",
     "radarColor": "#1a4be0",
-    "growingAnimation": false,
+    "growingAnimation": true,
     "contribColors": [
       "#e8edf5",
       "#bcc4f1",
@@ -24,7 +24,7 @@
     "strongColor": "#7ca0ff",
     "weakColor": "#848896",
     "radarColor": "#3b6bf5",
-    "growingAnimation": false,
+    "growingAnimation": true,
     "contribColors": [
       "#17181f",
       "#22265e",
