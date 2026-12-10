@@ -1,67 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
   <defs>
-    <linearGradient id="bgD" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0B131E"/>
+    <linearGradient id="seamD" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B6BF5" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#7CA0FF" stop-opacity="0.55"/>
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#7CA0FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#3B6BF5" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowD" cx="84%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.18"/>
-      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
-    </radialGradient>
     <pattern id="gridD" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.036" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1200" height="250" rx="16" fill="url(#bgD)"/>
-  <rect width="1200" height="250" rx="16" fill="url(#gridD)"/>
-  <rect width="1200" height="250" rx="16" fill="url(#glowD)"/>
-  <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="15.25" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
 
-  <!-- Left Identity -->
-  <rect x="56" y="48" width="10" height="10" rx="5" fill="#22C55E"/>
-  <text x="76" y="57.5" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="1.4">SCAU SOFTWARE ENGINEERING · CLASS OF 2028</text>
+  <!-- Pure neutral dark surface (#0a0b0e) -->
+  <rect width="1200" height="240" rx="12" fill="#0A0B0E"/>
+  <rect width="1200" height="240" rx="12" fill="url(#gridD)"/>
 
-  <text x="56" y="128" fill="#F9FAFB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.2">Tim2354</text>
-  <text x="292" y="126" fill="#6B7280" font-family="'Microsoft YaHei', 'PingFang SC', -apple-system, sans-serif" font-size="24" font-weight="500">/  廖信同</text>
-
-  <text x="56" y="172" fill="#D1D5DB" font-family="'Microsoft YaHei', 'PingFang SC', -apple-system, sans-serif" font-size="20" font-weight="400">Agent Harness 运行层 · 全栈 AI 系统 · 规约驱动工程实践</text>
-
-  <!-- Tech pills -->
-  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="500">
-    <rect x="56" y="196" width="66" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="89" y="214.5" text-anchor="middle" fill="#FDBA74">Rust</text>
-
-    <rect x="132" y="196" width="52" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="158" y="214.5" text-anchor="middle" fill="#67E8F9">Go</text>
-
-    <rect x="194" y="196" width="112" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="250" y="214.5" text-anchor="middle" fill="#93C5FD">TypeScript</text>
-
-    <rect x="316" y="196" width="80" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <text x="356" y="214.5" text-anchor="middle" fill="#86EFAC">Python</text>
+  <!-- Subtle CST-Pilot lit grid nodes -->
+  <g fill="#A4C4FF" fill-opacity="0.30">
+    <rect x="767" y="63" width="2" height="2"/>
+    <rect x="767" y="127" width="2" height="2"/>
+    <rect x="767" y="191" width="2" height="2"/>
+    <rect x="47" y="63" width="2" height="2"/>
+    <rect x="1151" y="63" width="2" height="2"/>
+    <rect x="1151" y="191" width="2" height="2"/>
   </g>
 
-  <!-- Right subtle architectural card -->
-  <g transform="translate(830, 44)">
-    <rect width="314" height="162" rx="12" fill="#0B0F17" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.12"/>
-    <circle cx="20" cy="20" r="4.5" fill="#EF4444" fill-opacity="0.7"/>
-    <circle cx="35" cy="20" r="4.5" fill="#F59E0B" fill-opacity="0.7"/>
-    <circle cx="50" cy="20" r="4.5" fill="#22C55E" fill-opacity="0.7"/>
-    <text x="72" y="24" fill="#6B7280" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">agent-workspace</text>
-    <line x1="0" y1="36" x2="314" y2="36" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <!-- Specular top hairline & 1px subtle border -->
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="11.5" stroke="#F2F3F5" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="12" y1="0.5" x2="1188" y2="0.5" stroke="url(#seamD)" stroke-width="1"/>
 
-    <text x="18" y="62" fill="#22C55E" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">$ focus</text>
-    <text x="86" y="62" fill="#E5E7EB" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">CST-Pilot · v0.7-beta</text>
+  <!-- Left Identity Column (x = 48) -->
+  <circle cx="52" cy="52" r="3" fill="#3B6BF5"/>
+  <text x="66" y="56" fill="#848896" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.2">SCAU · SOFTWARE ENGINEERING · 2028</text>
 
-    <text x="18" y="90" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">$ stack</text>
-    <text x="86" y="90" fill="#D1D5DB" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">GPUI / TUI / React 19</text>
+  <text x="48" y="120" fill="#F2F3F5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="600" letter-spacing="-1.2">Tim2354</text>
+  <text x="268" y="119" fill="#848896" font-family="'Source Han Sans CN', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="400">廖信同</text>
 
-    <text x="18" y="118" fill="#A78BFA" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">$ gate</text>
-    <text x="86" y="118" fill="#D1D5DB" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">SDD + ReadOnly Review</text>
+  <text x="48" y="158" fill="#A1A4B0" font-family="'Source Han Sans CN', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" font-weight="400">Agent Harness 运行层 · 全栈 AI 系统 · 规约驱动工程实践</text>
 
-    <text x="18" y="146" fill="#9CA3AF" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">$ site</text>
-    <text x="86" y="146" fill="#4ADE80" font-family="'SFMono-Regular', Consolas, monospace" font-size="13">cst-pilot.cstoa.top</text>
+  <text x="48" y="198" fill="#848896" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="400" letter-spacing="0.4">Rust  /  Go  /  TypeScript  /  Python</text>
+
+  <!-- Single 1px vertical hairline divider (no nested card) -->
+  <line x1="768" y1="36" x2="768" y2="204" stroke="#F2F3F5" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Right Key-Value Hairline Flow (left key x=804, right value x=904) -->
+  <g font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">
+    <text x="804" y="64" fill="#848896" font-weight="500">PROJECT</text>
+    <text x="904" y="64" fill="#F2F3F5" font-weight="500">CST Pilot · v0.7-beta</text>
+    <line x1="804" y1="80" x2="1152" y2="80" stroke="#F2F3F5" stroke-opacity="0.09" stroke-width="1"/>
+
+    <text x="804" y="108" fill="#848896" font-weight="500">RUNTIME</text>
+    <text x="904" y="108" fill="#A1A4B0" font-weight="400">GPUI · Ratatui · React 19</text>
+    <line x1="804" y1="124" x2="1152" y2="124" stroke="#F2F3F5" stroke-opacity="0.09" stroke-width="1"/>
+
+    <text x="804" y="152" fill="#848896" font-weight="500">PRACTICE</text>
+    <text x="904" y="152" fill="#A1A4B0" font-weight="400">SDD · Read-Only Review</text>
+    <line x1="804" y1="168" x2="1152" y2="168" stroke="#F2F3F5" stroke-opacity="0.09" stroke-width="1"/>
+
+    <text x="804" y="196" fill="#848896" font-weight="500">SITE</text>
+    <text x="904" y="196" fill="#7CA0FF" font-weight="500">cst-pilot.cstoa.top</text>
   </g>
 </svg>
