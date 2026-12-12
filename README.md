@@ -8,6 +8,14 @@
 </picture>
 </a>
 
+<a href="mailto:tim2354@foxmail.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/availability-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/availability-light.webp" />
+  <img alt="I'm looking for an internship! Full-Stack & AI Agent Engineering — Onsite · Mainland China | Remote · Worldwide" src="./assets/availability-light.webp" width="100%" />
+</picture>
+</a>
+
 </div>
 
 ## Engineering Activity
