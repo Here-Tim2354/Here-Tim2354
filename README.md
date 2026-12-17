@@ -19,7 +19,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-activity-dark.webp" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-activity-light.webp" />
-  <img alt="Engineering Activity — 622 CST Pilot commits · 972yr contrib · 28d streak" src="./assets/header-activity-light.webp" width="100%" />
+  <img alt="Engineering Activity — 683 CST Pilot commits · 1,049yr contrib · 28d streak" src="./assets/header-activity-light.webp" width="100%" />
 </picture>
 
 <picture>
@@ -31,7 +31,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-ai-dark.webp" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-ai-light.webp" />
-  <img alt="AI Harness &amp; Scale — 22.07B tokens · 94.4% cache hit · 129K calls" src="./assets/header-ai-light.webp" width="100%" />
+  <img alt="AI Harness &amp; Scale — 25.28B tokens · 94.6% cache hit · 144K calls" src="./assets/header-ai-light.webp" width="100%" />
 </picture>
 
 <picture>
